@@ -10,6 +10,9 @@ export default function ShutdownNotice() {
           and the site no longer accepts new data.
         </p>
         <p>
+          <strong>Your data:</strong> all Iron Path accounts and synced game data have been permanently deleted.
+        </p>
+        <p>
           <strong>RuneLite plugin:</strong> Iron Path is being removed from the RuneLite Plugin Hub. You can uninstall
           it now from the Plugin Hub panel in RuneLite. Until you do, the plugin cannot sync anything.
         </p>
