@@ -1,12 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { AnalyticsTracker } from "@/components/analytics-tracker";
-import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: siteUrl(process.env.IRON_PATH_API_ORIGIN),
-  title: "Iron Path — Old School progress, properly tracked",
-  description: "Quest readiness, item grinds, banked XP, and a trophy case for Old School RuneScape iron accounts."
+  title: "Iron Path is shutting down",
+  description: "Iron Path, the Old School RuneScape iron-account progress journal, is shutting down.",
+  robots: { index: false, follow: false }
 };
 
 export const viewport: Viewport = {
@@ -17,7 +15,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body><AnalyticsTracker />{children}</body>
+      <body>{children}</body>
     </html>
   );
 }
